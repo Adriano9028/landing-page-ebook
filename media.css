@@ -1,0 +1,83 @@
+@media screen and (max-width: 1360px) {
+    #interface{
+    padding: 0 2%;
+}
+header{
+    height: 60px;
+}
+ .logo h2{
+    font-size: 1.5rem;
+}
+.container-ebbok{
+    height: 620px;
+    padding-top: 50px;
+}
+.container-ebbok h1{
+    font-size: 2rem;
+    width: 200px;
+}
+.container-ebbok h2{
+    font-size: 1.5rem;
+    width: 300px;
+}
+.container-ebbok p{
+    font-size: 18px;
+    font-weight: 500;
+    width: 200px;
+}
+form input{
+    border: 2px solid black;
+    padding: 20px;
+    margin: 10px 0;
+    width: 300px;
+}
+form  button{
+    margin-left: 30px;
+    font-size: 18px;
+    width: 250px;  
+}
+
+.img-livro img{
+    width: 200px;
+   margin-top: -20px;
+   margin-left: -145px;
+  
+}
+
+/* Como esse livro pode me ajudar */
+.ebook-help h1{
+    padding-top: 30px;
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+/* Box */
+.container-box .box-help {
+    height: 970px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.box-help .box{
+  cursor: pointer;
+  margin: 10px 0;
+  padding: 20px;
+}
+.box img{
+    mix-blend-mode: multiply; 
+    margin-left: 30%;
+    margin-top: 10px;
+    width: 50px;
+    background-color: transparent;
+}
+.box .icon{
+    margin-bottom: 30px;
+}
+.box h2{
+   text-align: center;
+    margin-top: 20px;
+    width: 200px;
+}
+    
+}

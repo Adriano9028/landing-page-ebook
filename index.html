@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <!-- Bootstrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- /Bootstrap-->
+
+    <!-- Google fonts-->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400;1,700&family=Coiny&family=Fascinate&family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Luckiest+Guy&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Passion+One:wght@400;700;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+FR+Trad:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sriracha&display=swap" rel="stylesheet">
+     <!--/ Google fonts-->
+    <title>EBOOK</title>
+</head>
+<body>
+    <header>
+        <div id="interface">
+            <div class="logo">
+                <h2>EBOOK JavaScript</h2>
+            </div>
+        </div>
+    </header>
+
+    <section class="container-ebbok">
+        <div id="interface">
+            <h1>
+                EBOOK GRATUITO:
+            </h1>
+            <h2>
+                Lógica de Programação e Algoritmo com JavaScript
+            </h2>
+            <p>Cadastre-se e receba o ebook no seu email!</p>
+
+            <form id="meuCampoInput" >
+                <input type="text" placeholder="Digite seu nome completo">
+                <input type="email" placeholder="Digite seu Email">
+                <input type="number" placeholder="Digite seu número">
+               <button><a href="https://www.kufunda.net/publicdocs/L%C3%B3gica%20de%20Programa%C3%A7%C3%A3o%20e%20Algor%C3%ADtmos%20com%20JavaScript%20(Ed%C3%A9cio%20Fernando%20Iepsen).pdf" target="_blank">Baixar o Ebook Gratuito<i class="bi bi-play-circle"></i></a></button>
+            </form>
+
+           </div>
+
+             <section class="img-livro">
+
+                   <img src="imagem/1691354980.png" alt="livro">
+
+               </section>
+             </section>
+
+
+             <section class="ebook-help">
+                <div id="interface">
+                    <h1>COMO ESSE EBOOK VAI ME AJUDAR?</h1>
+                </div>
+            </section>
+
+                <section class="container-box">
+                    <div id="interface">
+                        <div class="box-help">
+                            <div class="box">
+                                <img src="imagem/915dcc4ff62e7b46cd394bb8b67d4181-homem-com-engrenagens-na-cabeca-cortado.webp" alt="">
+                                <h2>Aprenda os conceitos básicos com JS.</h2>
+                            </div>
+                            <div class="box">
+                                <img class="icon" src="imagem/367772.png" alt="">
+                                <h2>Uso de Variáveis e Constantes.</h2>
+                            </div>
+                            <div class="box">
+                                <img src="imagem/png-transparent-computer-icons-the-book-thief-book-angle-rectangle-curriculum.png" alt="">
+                                <h2>Exercícios práticos para seu desenvolvimento. </h2>
+                            </div>
+                            <div class="box">
+                                <img class="icon" src="imagem/images.png" alt="">
+                                <h2>Uso do JavaScript com HTML e CSS.  </h2>
+                            </div>
+                        </div>
+
+                    </div>    
+                        
+                  </section>
+
+
+
+
+
+                    <script>
+                    alert("Obrigado!" + "\n Agradecemos pelo seu interesse no EBOOK: " + "\n Lógica de Programação e Algoritmo com JavaScript" )
+                    const campo = document.getElementById('meuCampoInput');
+
+                   campo.addEventListener('keydown', function(e) {
+                   if (e.key === 'Enter') {
+                   e.preventDefault(); // Impede que o Enter ative o form ou alert
+                   }
+                   });
+                  
+                  </script>
+
+
+</body>
+</html>
